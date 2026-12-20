@@ -5,21 +5,21 @@ OpsBoard is a team issue and task management app built with the MERN stack. Deve
 **Problem it solves:** small teams often track bugs and tasks across chats and spreadsheets, so ownership, discussion and history get lost. OpsBoard keeps tasks, owners, comments and a change history in one place.
 
 **Repository:** https://github.com/pew1906/opsboard
-**Demo video:** [ADD YOUR DEMO LINK HERE]
-
 ---
 
 ## Screenshots
 
-| Login | Projects |
-|---|---|
-| ![Login](screenshots/login.png) | ![Projects](screenshots/projects.png) |
+### Login
+![Login](login.png)
 
-| Kanban board | Dashboard |
-|---|---|
-| ![Board](screenshots/board.png) | ![Dashboard](screenshots/dashboard.png) |
+### Projects
+![Projects](projects.png)
 
----
+### Kanban Board
+![Board](board.png)
+
+### Dashboard
+![Dashboard](dashboard.png)
 
 ## Features
 
